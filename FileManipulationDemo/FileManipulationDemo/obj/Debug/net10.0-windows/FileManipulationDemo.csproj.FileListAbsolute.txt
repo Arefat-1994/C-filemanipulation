@@ -1,0 +1,38 @@
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.exe
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.deps.json
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.runtimeconfig.json
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.pdb
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\MainWindow.baml
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\MainWindow.g.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\App.g.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo_MarkupCompile.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.g.resources
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.GeneratedMSBuildEditorConfig.editorconfig
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.AssemblyInfoInputs.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.AssemblyInfo.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.csproj.CoreCompileInputs.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\refint\FileManipulationDemo.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.pdb
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.genruntimeconfig.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\FileManipulationDemo\obj\Debug\net10.0-windows\ref\FileManipulationDemo.dll
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.exe
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.deps.json
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.runtimeconfig.json
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.dll
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\bin\Debug\net10.0-windows\FileManipulationDemo.pdb
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo_MarkupCompile.cache
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.g.resources
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.dll
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\refint\FileManipulationDemo.dll
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.pdb
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\FileManipulationDemo.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\filemanipiulation\FileManipulationDemo\FileManipulationDemo\obj\Debug\net10.0-windows\ref\FileManipulationDemo.dll
